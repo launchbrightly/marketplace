@@ -2,6 +2,7 @@
   "name": "launchbrightly",
   "displayName": "LaunchBrightly",
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Browse product screenshots and review visual changes from LaunchBrightly audits in Claude. The plugin has read-only access to your workspace.",
   "author": {
     "name": "LaunchBrightly",
