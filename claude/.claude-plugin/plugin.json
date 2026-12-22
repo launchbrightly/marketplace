@@ -1,0 +1,16 @@
+{
+  "name": "launchbrightly",
+  "displayName": "LaunchBrightly",
+  "version": "1.0.0",
+  "description": "Browse product screenshots and review visual changes from LaunchBrightly audits in Claude. The plugin has read-only access to your workspace.",
+  "author": {
+    "name": "LaunchBrightly",
+    "url": "https://launchbrightly.com"
+  },
+  "homepage": "https://launchbrightly.com",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://help.launchbrightly.com",
+  "supportUrl": "https://help.launchbrightly.com",
+  "privacyPolicyUrl": "https://launchbrightly.com/privacy",
+  "termsOfServiceUrl": "https://launchbrightly.com/terms"
+}

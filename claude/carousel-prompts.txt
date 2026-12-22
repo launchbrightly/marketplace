@@ -1,0 +1,3 @@
+Show me all the screenshots for our settings pages.
+How many visual changes did the last audit find?
+Which help center articles had images change in the last audit?

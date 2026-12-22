@@ -1,0 +1,14 @@
+{
+  "name": "LaunchBrightly",
+  "author": {
+    "name": "LaunchBrightly",
+    "email": "hello@launchbrightly.com",
+    "url": "https://launchbrightly.com"
+  },
+  "location": {
+    "support": {}
+  },
+  "defaultLocale": "en",
+  "marketingOnly": true,
+  "private": false
+}

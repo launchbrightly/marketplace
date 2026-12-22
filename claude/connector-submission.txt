@@ -1,0 +1,11 @@
+Name · LaunchBrightly
+One-liner · Automated Screenshots for your Help Center
+MCP server · https://mcp.launchbrightly.com/mcp
+
+LaunchBrightly automates and continuously updates screenshots and videos across your help center. Connect your LaunchBrightly workspace to view desktop and mobile product screenshots, compare audit results, and see what changed. The connector has read-only access to your workspace.
+
+Privacy policy · https://launchbrightly.com/privacy
+Terms · https://launchbrightly.com/terms
+Documentation and support · https://help.launchbrightly.com
+Support email · support@launchbrightly.com
+Icon · assets/icon.png

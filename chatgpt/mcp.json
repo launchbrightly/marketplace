@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "launchbrightly": {
+      "type": "streamable-http",
+      "url": "https://mcp.launchbrightly.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.launchbrightly.com/oauth2/authorize",
+            "tokenUrl": "https://mcp.launchbrightly.com/oauth2/token",
+            "client": {
+              "mode": "provided",
+              "clientId": "launchbrightly-mcp-chatgpt-prod",
+              "tokenEndpointAuthMethod": "none"
+            },
+            "baseScopes": [
+              "https://mcp.launchbrightly.com/mcp/audits.read",
+              "https://mcp.launchbrightly.com/mcp/elements.read"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

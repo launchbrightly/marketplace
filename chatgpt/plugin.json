@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "launchbrightly",
+  "version": "1.0.0",
+  "description": "Automatically generate fresh screenshots and animated videos of your product, detect UI changes, and sync approved updates directly to your help articles — keeping your visual documentation aligned with your product as it evolves. This plugin currently has read-only access to your screenshots and audit results.",
+  "author": {
+    "name": "LaunchBrightly",
+    "url": "https://launchbrightly.com"
+  },
+  "homepage": "https://launchbrightly.com",
+  "keywords": [
+    "documentation",
+    "screenshots",
+    "audits",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LaunchBrightly",
+        "shortDescription": "Automated Product Screenshots",
+        "longDescription": "LaunchBrightly automates and continuously updates screenshots and videos across your help center. Connect your LaunchBrightly workspace to view desktop and mobile product screenshots, compare audit results, and see what changed. The plugin currently has read-only access to your workspace.",
+        "developerName": "LaunchBrightly",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://launchbrightly.com",
+        "privacyPolicyURL": "https://launchbrightly.com/privacy",
+        "termsOfServiceURL": "https://launchbrightly.com/terms",
+        "supportURL": "https://help.launchbrightly.com",
+        "defaultPrompt": [
+          "Show me all the screenshots for our settings pages.",
+          "How many visual changes did the last audit find?",
+          "Which help center articles had images change in the last audit?"
+        ],
+        "brandColor": "#4f46e5",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

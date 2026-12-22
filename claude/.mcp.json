@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "launchbrightly": {
+      "type": "http",
+      "url": "https://mcp.launchbrightly.com/mcp"
+    }
+  }
+}
