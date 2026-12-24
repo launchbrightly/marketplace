@@ -2,8 +2,9 @@
 
 Collateral for LaunchBrightly listings in third-party app marketplaces: logos,
 screenshots, app manifests and listing copy used when submitting (and
-re-submitting) to each marketplace's review process. Nothing here is built or
-deployed. These files are uploaded to each marketplace by hand.
+re-submitting) to each marketplace's review process. This repository
+has no application build or deployment. Most files are uploaded to each
+marketplace by hand. The Claude plugin is the exception (see below).
 
 One folder per marketplace:
 
@@ -28,6 +29,11 @@ then pair both listings. The portal reads the bundle metadata from
 `claude/.claude-plugin/plugin.json`. Both submissions use the same MCP server
 URL. The bundle is MIT licensed and published from this public repository.
 [Claude plugin submission](https://claude.com/docs/plugins/submit)
+
+Once the plugin is listed, Anthropic fetches new versions from the tracked GitHub
+branch or tag. Versions that pass its checks can go live automatically when
+auto-publish applies, so treat any merge that changes `claude/` as a release and
+raise `version` in `claude/.claude-plugin/plugin.json`.
 
 ## Adding another marketplace
 
